@@ -1,22 +1,23 @@
 ## Grobe Priorisierung
 (detaillierter dann in Issues)
 ### Backend
-- Programm/Server soll starten können i.e. main Funktion
-- Logs produzieren
-- Filesystem Events produzieren
-- Filesystem Events konsumieren/in DB schreiben
-- Datenbank lesen/schreiben über StorageManager-Funktionen
-- Transaktionen
-- Webserver
-- PluginManager
+- [ ] Programm/Server soll starten können i.e. main Funktion
+- [ ] Logs produzieren
+- [ ] Filesystem Events produzieren
+- [ ] Filesystem Events konsumieren/in DB schreiben
+- [ ] Datenbank lesen/schreiben über StorageManager-Funktionen
+- [ ] Transaktionen
+- [ ] Webserver
+- [ ] PluginManager
 ### Frontend
-- Position Tabelle/Sidebar aka index
-- Tabelle
-- Entry
-- Sequence
-- EntryInfo
-- MetadataEditor (komplex)
-- Logpanel
+- [ ] Position Tabelle/Sidebar aka index
+- [ ] Tabelle
+- [ ] Entry
+- [ ] Sequence
+- [ ] EntryInfo
+- [ ] MetadataEditor (komplex)
+- [ ] Logpanel
+
 jeweils für verwendete Komponenten zuerst Platzhalter verwenden
 Häufigste Layout Probleme sind mit Flexbox, hier gutes Tutorial https://flexboxfroggy.com/
 Für Styling zuerst schauen ob es schon fertige Komponenten gibt https://daisyui.com/components/
