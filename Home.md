@@ -108,5 +108,5 @@ Copilot/kleine Sachen generieren/sich Sachen erklären lassen ok, große Teile o
 	- optional mit storybook, wahrscheinlich erstmal overkill https://storybook.js.org/
 - um beides zusammen testen muss docker erst gemacht werden und backend größtenteils funktionieren
 ## Sonstiges
-- Backend: in fertigem Code am Ende nirgends panic/unwrap/todo
+- Backend: in fertigem Code am Ende nirgends unwrap/todo und panic nur an sinnvollen Stellen
 - Dokumentation: kann erstmal relativ knapp ausfallen, wir haben ja schon viel im Entwurfsheft stehen, es sollte aber Kommentare da sein *warum* man etwas so oder so implementiert
