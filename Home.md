@@ -107,8 +107,9 @@ Copilot/kleine Sachen generieren/sich Sachen erklären lassen ok, große Teile o
 	- kann man generieren
 	- Hauptaufwand ist Layouts/Styling schreiben/fixen, einzelne Funktionen testen ist weniger wichtig
 	- optional mit storybook, wahrscheinlich erstmal overkill https://storybook.js.org/
-- um beides zusammen testen muss docker erst gemacht werden und backend größtenteils funktionieren
+- um beides zusammen testen muss erst mal backend größtenteils funktionieren
 ## Sonstiges
 - Backend: in fertigem Code am Ende nirgends unwrap/todo und panic nur an sinnvollen Stellen
 - Dokumentation: kann erstmal relativ knapp ausfallen, wir haben ja schon viel im Entwurfsheft stehen, es sollte aber Kommentare da sein *warum* man etwas so oder so implementiert
 - Wenn man im Frontend Types (spezifisch "type" und "interface", nicht "enum" oder Funktionen) muss man "import type {x} from "y"" verwenden, ansonsten ohne das type im Import. Ansonsten bekommt man einen build error wenn man das über yarn build oder docker startet.
+- wenn man den backend server ausführen will muss momentan eine postgres db irgendwo laufen. Entweder man startet die selbst oder man nutzt die docker compose (stark empfohlen), ansonsten bekommt man einen Fehler. Das ist nicht unbedingt notwendig wenn man bloß unit tests ausführt.
