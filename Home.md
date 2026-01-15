@@ -111,3 +111,4 @@ Copilot/kleine Sachen generieren/sich Sachen erklären lassen ok, große Teile o
 ## Sonstiges
 - Backend: in fertigem Code am Ende nirgends unwrap/todo und panic nur an sinnvollen Stellen
 - Dokumentation: kann erstmal relativ knapp ausfallen, wir haben ja schon viel im Entwurfsheft stehen, es sollte aber Kommentare da sein *warum* man etwas so oder so implementiert
+- Wenn man im Frontend Types (spezifisch "type" und "interface", nicht "enum" oder Funktionen) muss man "import type {x} from "y"" verwenden, ansonsten ohne das type im Import. Ansonsten bekommt man einen build error wenn man das über yarn build oder docker startet.
