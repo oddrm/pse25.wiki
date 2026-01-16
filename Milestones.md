@@ -1,5 +1,4 @@
-## Grobe Priorisierung
-(detaillierter dann in Issues)
+(detaillierter in Issues)
 ### Backend
 - [x] Programm/Server soll starten können i.e. main Funktion
 - [ ] Logs produzieren
