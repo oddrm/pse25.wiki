@@ -1,4 +1,4 @@
-
+## Frontend
 jeweils für verwendete Komponenten zuerst Platzhalter verwenden
 Häufigste Layout Probleme sind mit Flexbox, hier gutes Tutorial https://flexboxfroggy.com/
 Für Styling zuerst schauen ob es schon fertige Komponenten gibt https://daisyui.com/components/
