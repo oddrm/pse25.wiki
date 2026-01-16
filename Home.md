@@ -1,7 +1,7 @@
 ## Grobe Priorisierung
 (detaillierter dann in Issues)
 ### Backend
-- [ ] Programm/Server soll starten können i.e. main Funktion
+- [x] Programm/Server soll starten können i.e. main Funktion
 - [ ] Logs produzieren
 - [ ] Filesystem Events produzieren
 - [ ] Filesystem Events konsumieren/in DB schreiben
