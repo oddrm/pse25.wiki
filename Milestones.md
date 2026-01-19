@@ -1,7 +1,7 @@
 (detaillierter in Issues)
 ### Backend
 - [x] Programm/Server soll starten können i.e. main Funktion
-- [ ] Logs produzieren
+- [x] Logs produzieren
 - [ ] Filesystem Events produzieren
 - [ ] Filesystem Events konsumieren/in DB schreiben
 - [ ] Datenbank lesen/schreiben über StorageManager-Funktionen
