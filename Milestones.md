@@ -9,7 +9,7 @@
 - [ ] Webserver
 - [ ] PluginManager
 ### Frontend
-- [ ] Position Tabelle/Sidebar aka index
+- [x] Position Tabelle/Sidebar aka index
 - [ ] Tabelle
 - [ ] Entry
 - [ ] Sequence
