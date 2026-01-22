@@ -15,4 +15,4 @@
 - [ ] Sequence
 - [ ] EntryInfo
 - [ ] MetadataEditor (komplex)
-- [ ] Logpanel
+- [x] Logpanel
