@@ -21,8 +21,8 @@ mit `./run.tests.sh frontend`. Wird komplett lokal ausgeführt. Tests liegen als
 ## e2e (end to end) tests
 startet sowohl backend als auch frontend und führt außerdem playwright tests aus. Unit tests werden *nicht* ausgeführt. Playwright simuliert verschiedene Browser und testet die gesamte Anwendung. Verwendet nur Docker builds, Rust oder JS Build tools werden *nicht* benötigt. Es wird ein html Report unter frontend/playwright-report generiert, kann man im Browser anschauen.
 
-# watch
-Startet die gesamte Anwendung und baut neu bei Änderungen (momentan nur bei Änderungen im Backend) 
+# Dev
+Startet die gesamte Anwendung und baut neu bei Änderungen (momentan nur bei Änderungen im Backend). Brauch keine Rust build tools.
 
 # Links
 - [https://doc.rust-lang.org/book/ch11-00-testing.html](https://doc.rust-lang.org/book/ch11-00-testing.html)
