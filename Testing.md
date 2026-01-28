@@ -1,4 +1,4 @@
-Tests ausführen grundsätzlich über das run.tests.sh script. Das erste Mal ausführen braucht immer länger v.a. e2e bis zu mehrere Minuten. Weitere Ausführungen (auch bei Code Änderungen) sind aber deutlich schneller. Das Skript ist bis jetzt nur unter Linux getestet; es *sollte* unter Mac relativ problemlos funktionieren und unter Windows hoffentlich. Probleme dabei als Issues schreiben. 
+Tests ausführen grundsätzlich über das run.sh script. Das erste Mal ausführen braucht immer länger v.a. e2e bis zu mehrere Minuten. Weitere Ausführungen (auch bei Code Änderungen) sind aber deutlich schneller. Das Skript ist bis jetzt nur unter Linux getestet; es *sollte* unter Mac relativ problemlos funktionieren und unter Windows hoffentlich. Probleme dabei als Issues schreiben. 
 
 # Arten von Tests
 ## Backend
